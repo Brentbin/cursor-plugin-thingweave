@@ -2,6 +2,25 @@
 
 A ThingWeave client integration for hardware feasibility and project planning. It includes three skills for feasibility research, design-stage guidance, and project handoff.
 
+## Quick install (one-click MCP)
+
+- **Add ThingWeave (full workspace, Google OAuth 2.1)**: [Add to Cursor](cursor://anysphere.cursor-deeplink/mcp/install?name=thingweave&config=eyJ1cmwiOiJodHRwczovL3RoaW5nd2VhdmUuY29tL21jcCJ9)
+- **Add Public Guides Only (read-only, no sign-in)**: [Add Public Guides to Cursor](cursor://anysphere.cursor-deeplink/mcp/install?name=thingweave-public&config=eyJ1cmwiOiJodHRwczovL3RoaW5nd2VhdmUuY29tL21jcC9wdWJsaWMifQ%3D%3D)
+
+Or copy into `~/.cursor/mcp.json`:
+
+```json
+{
+  "mcpServers": {
+    "thingweave": {
+      "url": "https://thingweave.com/mcp"
+    }
+  }
+}
+```
+
+## Local plugin installation (fallback)
+
 For a local editor installation on macOS or Linux, extract the ZIP so the manifest is at `~/.cursor/plugins/local/thingweave/.cursor-plugin/plugin.json`, then restart the editor and open plugin settings. For a marketplace submission, put the extracted files at the root of a public plugin repository and submit its URL at https://cursor.com/marketplace/publish.
 
 ## Connect your workspace
