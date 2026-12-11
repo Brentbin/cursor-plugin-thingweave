@@ -1,6 +1,6 @@
 # ThingWeave for Cursor / Grok Build
 
-A ThingWeave (`0.3.0`) client integration for hardware feasibility and project planning. It includes three skills for feasibility research, design-stage guidance, and project handoff (including Topology 1 external compute).
+A ThingWeave (`0.4.0`) client integration for hardware feasibility and project planning. It includes three skills for feasibility research, design-stage guidance, and project handoff (including Topology 1 external compute).
 
 For a local editor installation on macOS or Linux, extract the ZIP so the manifest is at `~/.cursor/plugins/local/thingweave/.cursor-plugin/plugin.json`, then restart the editor and open plugin settings. For a marketplace submission, put the extracted files at the root of a public plugin repository and submit its URL at https://cursor.com/marketplace/publish.
 
@@ -15,7 +15,7 @@ Connect the `thingweave` MCP server (`https://thingweave.com/mcp`). Follow the b
 - `compute:write` *(optional)* — submit and update Topology 1 external compute/simulation/calibration tasks (`compute_task_submit`, `compute_task_update`) and structured experiment results (`experiment_result_submit`). ThingWeave never collects, stores, or proxies Google Colab OAuth tokens.
 - `offline_access` *(when requested)* — 5-minute access tokens, 30-day idle sliding refresh expiry, 90-day absolute maximum lifetime.
 
-To check the connection without changing a project, ask “Which ThingWeave projects can this client access?” An empty list is normal for a new account. If you have a project, bind it from your account before requesting private project information. The workflow uses your client's model and the project information you authorize. For standalone unauthenticated guide lookups, ThingWeave also exposes `https://thingweave.com/mcp/public`.
+To check the connection without changing a project, ask “Which ThingWeave projects can this client access?” An empty list is normal for a new account. If you have a project, bind it from your account before requesting private project information. The workflow uses your client's model and the project information you authorize. For guide and board lookups without signing in, `https://thingweave.com/mcp/public` serves `search_guides`, `get_guide`, `certification_path`, `hardware_stage_checklist`, `search_dev_boards`, `get_dev_board_spec`.
 
 ## Explicit boundaries
 
